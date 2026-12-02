@@ -1,7 +1,9 @@
 .Rproj.user
 .Rhistory
+.Rprofile
 .RData
 .Ruserdata
 .Renviron
 .env
 .claude/
+
